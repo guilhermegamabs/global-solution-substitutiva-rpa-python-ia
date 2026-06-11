@@ -53,12 +53,3 @@ python main.py
 - `output/indicadores_satelites.xlsx`
 - `logs/rpa.log`
 
-## Criterios
-
-| Criterio | Pts | Arquivo |
-|----------|-----|---------|
-| Tasks SO | 2,0 | `app/tasks_monitor.py` |
-| E-mails (Gmail API + SA) | 2,0 | `app/api_google/api_gmail.py` |
-| Arquivos grandes | 2,0 | `app/telemetry_processor.py` |
-| Excel | 2,0 | `app/excel_handler.py` |
-| Organizacao/erros/docs | 2,0 | estrutura modular + logger + README |
